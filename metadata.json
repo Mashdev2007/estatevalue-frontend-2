@@ -1,0 +1,6 @@
+{
+  "name": "EstateValue — US Property Valuation & Market Insights",
+  "description": "EstateValue is a modern US residential property valuation platform offering data-driven home price estimates, market insights, and transparent valuation methodology.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
